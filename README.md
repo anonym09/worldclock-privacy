@@ -1,2 +1,2 @@
-# worldclock_privacy_policy
+# worldclock-privacy
 3D worldclock
