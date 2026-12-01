@@ -51,8 +51,10 @@
   on the globe, your local weather and your city's name. You can refuse or withdraw permission at any time in your device
   settings; the app then uses your time zone to pick your city instead.</p>
 
-  <p>If device location isn't available or you decline it, the app may look up your approximate location (city level)
-  from your internet (IP) address using one of the IP-location services listed below.</p>
+  <p>If you allowed location but your device can't provide it (for example, location services are switched off), the
+  app may look up your approximate location (city level) from your internet (IP) address using one of the IP-location
+  services listed below. If you decline location access, the app doesn't do this; it uses your device's time zone
+  instead.</p>
 
   <p><strong>Information stored on your device only.</strong> Your favorite cities, settings (language, 12/24-hour clock,
   units, labels), the last city you selected and layout preferences are saved on your device. On Android, your favorites
@@ -77,11 +79,11 @@
     <tr><td><a href="https://www.bigdatacloud.com">BigDataCloud</a>, and
         <a href="https://nominatim.openstreetmap.org">OpenStreetMap Nominatim</a> as a backup
         (<a href="https://osmfoundation.org/wiki/Privacy_Policy">privacy policy</a>)</td>
-        <td>Coordinates of your location</td>
+        <td>Coordinates of your location, rounded to about 1 km</td>
         <td>Finding the name of your city</td></tr>
     <tr><td><a href="https://ipapi.co">ipapi.co</a>, <a href="https://ipwho.is">ipwho.is</a>,
         <a href="https://www.geojs.io">GeoJS</a>, <a href="https://freeipapi.com">FreeIPAPI</a></td>
-        <td>Your IP address (only if device location isn't used)</td>
+        <td>Your IP address (only if you allowed location but the device can't provide it)</td>
         <td>Approximate location</td></tr>
     <tr><td><a href="https://timeapi.io">timeapi.io</a>, <a href="https://time.now">time.now</a>,
         <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>; on Android also the time servers
@@ -116,7 +118,7 @@
 
   <h2>Contact</h2>
   <p>Questions about this policy or your data: <!-- Replace with your contact email (the same one as in Play Console). -->
-  <a href="mailto:kunalbandral@equinoxcouncil.com">your-email@example.com</a></p>
+  <a href="mailto:your-email@example.com">your-email@example.com</a></p>
 </main>
 </body>
 </html>
