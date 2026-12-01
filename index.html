@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>World Clock – Privacy Policy</title>
+<meta name="description" content="Privacy policy for the World Clock app (Android and web).">
+<style>
+  :root { --bg: #ffffff; --fg: #1b2230; --muted: #5a6475; --line: #e3e7ee; --accent: #0a7bb8; --card: #f5f7fa; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0b0f17; --fg: #e6ebf2; --muted: #9aa5b5; --line: #232b38; --accent: #4cc9f0; --card: #121925; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 2em 0 .5em; padding-top: .6em; border-top: 1px solid var(--line); }
+  p, li { color: var(--fg); }
+  .muted { color: var(--muted); }
+  a { color: var(--accent); }
+  ul { padding-left: 1.2em; }
+  .summary { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin: 20px 0; }
+  .summary ul { margin: 6px 0 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  .table-wrap { overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+  <h1>World Clock – Privacy Policy</h1>
+  <p class="muted">Effective date: December 1, 2026</p>
+
+  <p>This policy explains what information the <strong>World Clock</strong> app (the Android app and the web version,
+  “the app”) uses, why, and who it is shared with. The app is made by an independent developer (“we”).</p>
+
+  <div class="summary">
+    <strong>In short</strong>
+    <ul>
+      <li>No accounts, no ads, no analytics, no tracking. We don't sell any data.</li>
+      <li>Your location is optional. If you allow it, it is sent to weather and map services only to show your local weather
+        and city name, and is not stored by us.</li>
+      <li>Your favorites and settings stay on your device.</li>
+    </ul>
+  </div>
+
+  <h2>Information the app uses</h2>
+
+  <p><strong>Location (optional).</strong> With your permission, the app reads your device's location to show your city
+  on the globe, your local weather and your city's name. You can refuse or withdraw permission at any time in your device
+  settings; the app then uses your time zone to pick your city instead.</p>
+
+  <p>If device location isn't available or you decline it, the app may look up your approximate location (city level)
+  from your internet (IP) address using one of the IP-location services listed below.</p>
+
+  <p><strong>Information stored on your device only.</strong> Your favorite cities, settings (language, 12/24-hour clock,
+  units, labels), the last city you selected and layout preferences are saved on your device. On Android, your favorites
+  are also saved for the home-screen widget. This information is never sent to us. It is deleted when you clear the
+  app's data or uninstall it.</p>
+
+  <p><strong>What we don't collect.</strong> We don't collect your name, email address, contacts, photos, files, messages,
+  device identifiers, advertising ID, usage analytics or crash reports. The app has no accounts and no ads.</p>
+
+  <h2>Services the app connects to</h2>
+
+  <p>The app has no server of its own. To work, it sends requests directly from your device to the services below.
+  Like any website, these services receive your IP address with each request and may keep it in their logs under
+  their own privacy policies.</p>
+
+  <div class="table-wrap">
+  <table>
+    <tr><th>Service</th><th>What is sent</th><th>Why</th></tr>
+    <tr><td><a href="https://open-meteo.com">Open-Meteo</a></td>
+        <td>Coordinates of your location (rounded to about 100 m) and of the cities you view</td>
+        <td>Weather forecasts</td></tr>
+    <tr><td><a href="https://www.bigdatacloud.com">BigDataCloud</a>, and
+        <a href="https://nominatim.openstreetmap.org">OpenStreetMap Nominatim</a> as a backup
+        (<a href="https://osmfoundation.org/wiki/Privacy_Policy">privacy policy</a>)</td>
+        <td>Coordinates of your location</td>
+        <td>Finding the name of your city</td></tr>
+    <tr><td><a href="https://ipapi.co">ipapi.co</a>, <a href="https://ipwho.is">ipwho.is</a>,
+        <a href="https://www.geojs.io">GeoJS</a>, <a href="https://freeipapi.com">FreeIPAPI</a></td>
+        <td>Your IP address (only if device location isn't used)</td>
+        <td>Approximate location</td></tr>
+    <tr><td><a href="https://timeapi.io">timeapi.io</a>, <a href="https://time.now">time.now</a>,
+        <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>; on Android also the time servers
+        time.google.com (<a href="https://policies.google.com/privacy">Google</a>), time.cloudflare.com and
+        <a href="https://www.ntppool.org">pool.ntp.org</a></td>
+        <td>A request for the current time; no personal information</td>
+        <td>Showing the exact time even if your device clock is wrong</td></tr>
+  </table>
+  </div>
+
+  <p>All of these connections are encrypted (HTTPS), except the network time requests, which carry no personal
+  information. Earth imagery and the app's code are bundled with the Android app. The web version loads them from the
+  site that hosts it, and may load the 3D library from a public code library (cdnjs or jsDelivr) if needed.</p>
+
+  <h2>How long information is kept</h2>
+  <p>We don't store any of your information. Location is used only for the request that needs it. Information on your
+  device stays there until you clear the app's data or uninstall the app.</p>
+
+  <h2>Children</h2>
+  <p>The app is a general-audience utility and is not directed at children under 13. We don't knowingly collect
+  personal information from children.</p>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li>Allow or deny location access, or change it later in your device settings.</li>
+    <li>Delete everything the app stored by clearing its data (Android: Settings → Apps → World Clock → Storage →
+      Clear data) or by uninstalling it. On the web, clear the site's data in your browser.</li>
+  </ul>
+
+  <h2>Changes to this policy</h2>
+  <p>If the way the app handles information changes, we will update this page and its effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or your data: <!-- Replace with your contact email (the same one as in Play Console). -->
+  <a href="mailto:kunalbandral@equinoxcouncil.com">your-email@example.com</a></p>
+</main>
+</body>
+</html>
